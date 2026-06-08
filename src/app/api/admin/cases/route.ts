@@ -2,7 +2,7 @@
 // 小红书 AI 爆款教练 — 案例录入 API
 // POST /api/admin/cases — AI 分析 + 保存
 // ============================================================
-
+export const runtime = 'edge';
 import { NextResponse } from "next/server";
 import casesData from "@/data/cases.json";
 import type { CaseItem } from "@/lib/case-library";
