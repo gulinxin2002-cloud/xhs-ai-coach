@@ -3,7 +3,7 @@
 // 规则引擎评分 + AI 优化 + 规则引擎重评改写内容
 // POST /api/analyze
 // ============================================================
-
+export const runtime = 'edge';
 import { NextResponse } from "next/server";
 import { evaluate } from "@/lib/rule-engine";
 import { analyzeContent, mergeResults } from "@/lib/deepseek";
