@@ -2,7 +2,7 @@
 // 小红书 AI 爆款教练 — 选题分析 API
 // POST /api/analyze/topic
 // ============================================================
-
+export const runtime = 'edge';
 import { NextResponse } from "next/server";
 import { analyzeTopic } from "@/lib/deepseek";
 import type { TopicAnalyzeOutput } from "@/lib/deepseek";
